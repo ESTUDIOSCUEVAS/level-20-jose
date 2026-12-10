@@ -26,3 +26,9 @@
 - Rediseño visual de las secciones posteriores a la portada; portada, miniatura, configuración y mecánica Snake intactas. Récord y ranking integrados en el mismo bloque.
 - Se conservan los enlaces, los IDs de la interfaz y las tres RPC de Supabase. No requiere SQL nuevo.
 - Validado el render local con datos de demostración y sin desbordamiento horizontal a 320 y 390 px. Pendiente prueba de producción.
+
+## V8 — Ranked Mode
+- Elimina la sección de bienvenida; portada seguida de cuenta regresiva.
+- Ranking de cinco puestos (los vacíos se indican como disponibles), récord y posición propia en una sola sección. Avatares genéricos, medallas y actualización automática cada 15 segundos.
+- Pantalla de carga integrada, conexión anticipada al dominio Supabase y portada diferida hasta desbloquear la invitación; el cronómetro no empieza hasta que empieza el juego. La duración de la consulta real depende de la red y del servidor.
+- No se modifican las funciones RPC, los tokens, el SQL, las confirmaciones ni las reglas del juego. La URL y clave pública se conservan. No es necesario ejecutar SQL adicional.
