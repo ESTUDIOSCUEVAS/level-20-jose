@@ -32,3 +32,7 @@
 - Ranking de cinco puestos (los vacíos se indican como disponibles), récord y posición propia en una sola sección. Avatares genéricos, medallas y actualización automática cada 15 segundos.
 - Pantalla de carga integrada, conexión anticipada al dominio Supabase y portada diferida hasta desbloquear la invitación; el cronómetro no empieza hasta que empieza el juego. La duración de la consulta real depende de la red y del servidor.
 - No se modifican las funciones RPC, los tokens, el SQL, las confirmaciones ni las reglas del juego. La URL y clave pública se conservan. No es necesario ejecutar SQL adicional.
+
+## V9 — Misión final / Bonus Loot
+- Rediseño exclusivo de las secciones de ubicación y regalos. Ilustraciones recortadas de la maqueta aprobada y controles HTML funcionales. Se eliminan los números de sección de esos dos bloques.
+- Ranking V8, juego, portada, miniatura, configuración y RPC sin cambios. Subir también mision.webp y loot.webp en la raíz.
