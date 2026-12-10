@@ -14,3 +14,10 @@
 - Pendiente: prueba de integración real. El SQL previo confía en un tiempo enviado por el cliente, por lo que no impide trampas avanzadas. La página no contiene claves privadas. El desbloqueo es visual, no un control de acceso a los datos estáticos.
 
 - Miniatura de WhatsApp actualizada con el diseño aprobado (cabello recogido). Metadatos OG actualizados.
+
+## Revisión móvil v5
+- Al validar una invitación pendiente, aparece la misión animada, seguida de 3, 2, 1; el juego comienza automáticamente. El tiempo no incluye la animación.
+- Controles en cruz (arriba, abajo, izquierda, derecha) y gestos sobre el tablero. Si se pierde, se ofrece reintentar. Si la invitación ya se desbloqueó, abre directamente; mejorar el récord inicia una nueva partida automática.
+- Se incorporó la nueva portada vertical con trenzas, sin recortes ni duplicar sus textos.
+- No requiere cambios SQL: conserva las funciones RPC, la configuración y la miniatura aprobada.
+- La prueba local en modo demo no escribe en Supabase. Falta validar la nueva versión en producción con un enlace individual.
