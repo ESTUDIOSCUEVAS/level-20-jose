@@ -39,3 +39,8 @@
 
 
 V10: cuenta regresiva estilo HUD gamer, sin numeración editorial. Se mantienen sin cambios la lógica del contador, ranking, videojuego, Supabase y demás secciones.
+
+## V11 — Top 10
+- Ranking de diez jugadores, con colores individuales por posición, medallas del podio y resaltado del jugador actual. Los lugares vacantes conservan su etiqueta.
+- La función level20_ranking existente devuelve todos los scores; únicamente cambia el límite visual. Se mantiene la posición personal calculada sobre todos los jugadores.
+- Sin SQL adicional. Conserva las demás secciones, el juego, el panel, las confirmaciones y los activos de V10.
