@@ -36,3 +36,6 @@
 ## V9 — Misión final / Bonus Loot
 - Rediseño exclusivo de las secciones de ubicación y regalos. Ilustraciones recortadas de la maqueta aprobada y controles HTML funcionales. Se eliminan los números de sección de esos dos bloques.
 - Ranking V8, juego, portada, miniatura, configuración y RPC sin cambios. Subir también mision.webp y loot.webp en la raíz.
+
+
+V10: cuenta regresiva estilo HUD gamer, sin numeración editorial. Se mantienen sin cambios la lógica del contador, ranking, videojuego, Supabase y demás secciones.
