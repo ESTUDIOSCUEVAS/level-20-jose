@@ -1,0 +1,14 @@
+# LEVEL 20 – José Guadalupe | Eventos Digitales MX
+
+## Activar conexión
+1. En `config.js`, sustituir `https://TU-PROYECTO.supabase.co` por la URL pública exacta del proyecto existente. La clave publishable se recuperó del proyecto anterior: verificar que corresponde a esa URL. Nunca usar service_role.
+2. Mantener los archivos en la raíz del repositorio `level-20-jose`. Publicar en Cloudflare Pages (sin comando de build; directorio de salida raíz). Si se publica con otro dominio, actualizar og:image en index.html.
+3. Ejecutar `configurar_url_panel.sql` cuando el dominio definitivo sea `https://level-20-jose.pages.dev/`. Esto solo actualiza el campo de URL del evento, que ya usa el panel existente.
+4. Copiar un enlace personalizado desde el panel. La página acepta `?invitacion=TOKEN` y, por compatibilidad, `?id=TOKEN` o `?token=TOKEN`.
+
+## Prueba
+- Abrir `index.html?demo=1` para jugar sin Supabase y ver el diseño. El modo demo es local, no confirma asistencia ni modifica la base de datos. No es un mecanismo de acceso seguro al contenido; la invitación es estática y sus datos están en el HTML.
+- En producción, abrir un enlace real: verificar perfil, conseguir 3 diamantes, verificar score y confirmación en panel, recargar y consultar ranking. El intento posterior conserva el menor tiempo. La prueba real sí confirma la asistencia.
+- RPC usadas: `level20_perfil(p_enlace_id)`, `level20_registrar_score(p_enlace_id,p_score_ms)`, `level20_ranking(p_enlace_id)`. Los parámetros coinciden con el SQL de confirmación automática ejecutado previamente.
+- Ranking top 5 y posición propia; actualiza cada 15 segundos y manualmente. Sin datos ficticios en producción. Foto única extraída de la maqueta aprobada.
+- Pendiente: prueba de integración real. El SQL previo confía en un tiempo enviado por el cliente, por lo que no impide trampas avanzadas. La página no contiene claves privadas. El desbloqueo es visual, no un control de acceso a los datos estáticos.
