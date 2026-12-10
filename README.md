@@ -21,3 +21,8 @@
 - Se incorporó la nueva portada vertical con trenzas, sin recortes ni duplicar sus textos.
 - No requiere cambios SQL: conserva las funciones RPC, la configuración y la miniatura aprobada.
 - La prueba local en modo demo no escribe en Supabase. Falta validar la nueva versión en producción con un enlace individual.
+
+## Revisión v6
+- Rediseño visual de las secciones posteriores a la portada; portada, miniatura, configuración y mecánica Snake intactas. Récord y ranking integrados en el mismo bloque.
+- Se conservan los enlaces, los IDs de la interfaz y las tres RPC de Supabase. No requiere SQL nuevo.
+- Validado el render local con datos de demostración y sin desbordamiento horizontal a 320 y 390 px. Pendiente prueba de producción.
